@@ -242,8 +242,8 @@ code is non-zero if anything goes wrong.`, os.Args[0])
 		exit(1)
 	}
 
-	le.Printf("Firmware name0:'%s' name1:'%s' version:%d\n",
-		nameVer.Name0, nameVer.Name1, nameVer.Version)
+	le.Printf("Firmware name0:'%s' name1:'%s' version:%d plat ver: %d\n",
+		nameVer.Name0, nameVer.Name1, nameVer.Version, nameVer.PlatformVersion)
 	udi, err := tk.GetUDI()
 	if err != nil {
 		le.Printf("GetUDI failed: %v\n", err)

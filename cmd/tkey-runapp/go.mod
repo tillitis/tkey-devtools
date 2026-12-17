@@ -2,6 +2,8 @@ module github.com/tillitis/tkey-devtools/cmd/tkey-runapp
 
 go 1.23.0
 
+replace github.com/tillitis/tkeyclient => ../../../tkeyclient/
+
 require (
 	github.com/spf13/pflag v1.0.5
 	github.com/tillitis/tkeyclient v1.3.2-0.20261001100427-28b2446edd3a
